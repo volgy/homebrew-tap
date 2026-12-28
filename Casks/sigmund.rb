@@ -10,7 +10,9 @@ cask "sigmund" do
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
-  # Set the marker before macOS protects the installed app in Applications.
+  # About Sigmund reads this marker to offer `brew upgrade --cask sigmund`
+  # instead of a DMG download. Set it while staging because macOS can block
+  # extended attribute writes after the app moves into Applications.
   preflight_steps do
     run "/usr/bin/xattr",
         args: ["-w", "com.volgy.sigmund.installer", "homebrew", "{{staged_path}}/Sigmund.app"],
