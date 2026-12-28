@@ -10,12 +10,13 @@ cask "sigmund" do
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
-  app "Sigmund.app"
-  binary "#{appdir}/Sigmund.app/Contents/MacOS/sigmund-server"
-
-  postflight_steps do
+  # Set the marker before macOS protects the installed app in Applications.
+  preflight_steps do
     run "/usr/bin/xattr",
-        args: ["-w", "com.volgy.sigmund.installer", "homebrew", "{{appdir}}/Sigmund.app"],
+        args: ["-w", "com.volgy.sigmund.installer", "homebrew", "{{staged_path}}/Sigmund.app"],
         must_succeed: false
   end
+
+  app "Sigmund.app"
+  binary "#{appdir}/Sigmund.app/Contents/MacOS/sigmund-server"
 end
