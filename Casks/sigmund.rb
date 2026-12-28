@@ -12,4 +12,10 @@ cask "sigmund" do
 
   app "Sigmund.app"
   binary "#{appdir}/Sigmund.app/Contents/MacOS/sigmund-server"
+
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-w", "com.volgy.sigmund.installer", "homebrew", "{{appdir}}/Sigmund.app"],
+        must_succeed: false
+  end
 end
