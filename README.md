@@ -1,19 +1,26 @@
-# Homebrew tap
+# volgy/tap
 
-## Sigmund
+[Homebrew](https://brew.sh/) formulae and casks for projects by [@volgy](https://github.com/volgy).
 
-[Sigmund](https://github.com/volgy/sigmund) is a viewer for recorded complex I/Q signals. The cask requires Apple Silicon and macOS 15 or later.
+## Packages
+
+| Package | Description | Requirements | Install |
+| --- | --- | --- | --- |
+| [Sigmund](https://github.com/volgy/sigmund) | I/Q signal viewer and `sigmund-server` | Apple Silicon, macOS 15+ | `brew install --cask volgy/tap/sigmund` |
+
+## Using the tap
+
+The install command in the table adds the tap automatically. To browse the available packages first, run
 
 ```sh
-brew install --cask volgy/tap/sigmund
+brew tap volgy/tap
+brew tap-info volgy/tap
 ```
 
-Open **Sigmund** from Applications or run `sigmund-server --help` in a terminal. The server is available on your path and starts only when you run it.
-
-Quit Sigmund before upgrading. If you installed with Homebrew, use Homebrew for updates.
+Use the package name shown in the install command to check for updates, upgrade, or uninstall. For example, the following commands manage the Sigmund cask.
 
 ```sh
+brew info --cask volgy/tap/sigmund
 brew upgrade --cask sigmund
+brew uninstall --cask sigmund
 ```
-
-The cask uses the signed, notarized disk image from [Sigmund releases](https://github.com/volgy/sigmund/releases). Sigmund is licensed under [GPL-3.0-only](https://github.com/volgy/sigmund/blob/main/LICENSE).
