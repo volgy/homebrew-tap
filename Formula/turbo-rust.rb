@@ -1,7 +1,7 @@
 class TurboRust < Formula
   desc "Terminal IDE for Rust inspired by Turbo C++ 3.0 for DOS"
   homepage "https://github.com/volgy/turbo-rust"
-  version "0.2.0"
+  version "0.2.1"
   license "GPL-3.0-only"
 
   on_macos do
@@ -9,17 +9,17 @@ class TurboRust < Formula
     depends_on macos: :ventura
 
     url "https://github.com/volgy/turbo-rust/releases/download/v#{version}/turbo-rust-#{version}-macos-arm64.tar.gz"
-    sha256 "89b9c4b3a3586d426b4c21b38610924327f9be0748d5f22a40e080abd90298ac"
+    sha256 "159a5bbfffb4f055c3ea3da39b6a19de8c4308354138d9e81cfa8f34340530e1"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/volgy/turbo-rust/releases/download/v#{version}/turbo-rust-#{version}-linux-arm64.tar.gz"
-      sha256 "cc4dfb506ccdaab49842c47976b1d6e8e8302bf9fe38ca3f66cc2ea633d4b86e"
+      sha256 "d2f66a5e98150a412b04b2a0a538bffe98de271cd7daa4ccaac2fd043ab5de6a"
     end
     on_intel do
       url "https://github.com/volgy/turbo-rust/releases/download/v#{version}/turbo-rust-#{version}-linux-x86_64.tar.gz"
-      sha256 "e14bc449f897475bacd617b32c3ecaf608cd9641c5f4ced8cfab3acff9a92fa1"
+      sha256 "6346999a00d192124d4d8c3526b093a5566ad95f006fcff763badc2cf5e60b7e"
     end
   end
 
