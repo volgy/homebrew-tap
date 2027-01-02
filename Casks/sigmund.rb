@@ -1,6 +1,6 @@
 cask "sigmund" do
-  version "0.6.5"
-  sha256 "ae5f8cc40193400c10f99c33adfea41d1c7cd678467d1ff6207c24504e8ba22f"
+  version "0.6.6"
+  sha256 "e218fa9fa5fdfda9846ae3d409a2d6ee25d89e92489db2f58b9acee566882e92"
 
   url "https://github.com/volgy/sigmund/releases/download/v#{version}/sigmund-#{version}-macos-arm64.dmg"
   name "Sigmund"
